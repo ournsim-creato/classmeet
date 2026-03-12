@@ -2,11 +2,11 @@ package edu.handong.csee.java.example.comparable;
 
 public class Fruit implements Comparable<Fruit> {
 	private String fruitName;
-
+   // private int fruitNameLength;
 	public Fruit() {
 		fruitName = "";
 	}
-
+    
 	public Fruit(String name) {
 		fruitName = name;
 	}
@@ -18,7 +18,7 @@ public class Fruit implements Comparable<Fruit> {
 	public String getName() {
 		return fruitName;
 	}
-
+    
 	@Override
 	public int compareTo(Fruit otherFruit) {
 		return (fruitName.compareTo(otherFruit.fruitName));

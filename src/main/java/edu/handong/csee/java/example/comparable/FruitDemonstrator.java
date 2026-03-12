@@ -3,7 +3,7 @@ package edu.handong.csee.java.example.comparable;
 import java.util.Arrays;
 
 public class FruitDemonstrator {
-
+    // This class demonstrates the use of the Fruit class and its comparison capabilities.
 	public static void main(String[] args) {
 		Fruit[] fruits = new Fruit[4];
 		fruits[0] = new Fruit("Orange");
